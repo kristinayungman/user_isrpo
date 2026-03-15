@@ -19,5 +19,13 @@ namespace UserApp
         public string login { get; set; }
         public string password { get; set; }
         public bool admin { get; set; }
+
+        public string adminText
+        {
+            get
+            {
+                return (admin == true) ? "Администратор" : "Пользователь";
+            }
+        }
     }
 }

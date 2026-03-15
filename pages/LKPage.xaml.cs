@@ -20,9 +20,20 @@ namespace UserApp.pages
     /// </summary>
     public partial class LKPage : Page
     {
-        public LKPage()
+        public LKPage(User selectedUser)
         {
             InitializeComponent();
+            DataContext = selectedUser;
+        }
+
+        private void Exit_Click(object sender, RoutedEventArgs e)
+        {
+
+        }
+
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+            NavigationService.Navigate(new AutorisationPage());
         }
     }
 }

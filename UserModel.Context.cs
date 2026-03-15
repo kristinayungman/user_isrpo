@@ -13,10 +13,18 @@ namespace UserApp
     using System.Data.Entity;
     using System.Data.Entity.Infrastructure;
     
-    public partial class UserBaseEntities : DbContext
+    public partial class UserBaseEntities1 : DbContext
     {
-        public UserBaseEntities()
-            : base("name=UserBaseEntities")
+        private static UserBaseEntities1 _context;
+
+        public static UserBaseEntities1 GetContext()
+        {
+            if (_context == null)
+                _context = new UserBaseEntities1();
+            return _context;
+        }
+        public UserBaseEntities1()
+            : base("name=UserBaseEntities1")
         {
         }
     
@@ -25,6 +33,7 @@ namespace UserApp
             throw new UnintentionalCodeFirstException();
         }
     
+        public virtual DbSet<sysdiagrams> sysdiagrams { get; set; }
         public virtual DbSet<User> User { get; set; }
     }
 }

@@ -30,7 +30,7 @@ namespace UserApp.pages
 
         private void Register_Click(object sender, RoutedEventArgs e)
         {
-
+            NavigationService.Navigate(new RegisterPage());
         }
 
         private void Auto_Click(object sender, RoutedEventArgs e)
@@ -47,7 +47,9 @@ namespace UserApp.pages
             }
 
             MessageBox.Show("Добро пожаловать " + existingUser.fio, "Сообщение", MessageBoxButton.OK, MessageBoxImage.Information);
-            NavigationService.Navigate(new AutorisationPage());
+            if (existingUser.admin == true)
+                NavigationService.Navigate(new AdminPage(selectedUser: existingUser));
+            else NavigationService.Navigate(new LKPage(selectedUser: existingUser));
         }
     }
 }

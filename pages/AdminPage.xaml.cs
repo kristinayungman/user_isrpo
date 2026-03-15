@@ -20,9 +20,16 @@ namespace UserApp.pages
     /// </summary>
     public partial class AdminPage : Page
     {
-        public AdminPage()
+        public AdminPage(User selectedUser)
         {
             InitializeComponent();
+            // DataContext=selectedUser;
+            UsersDataGrid.ItemsSource = DB.Context.User.ToList();
+        }
+
+        private void Exit_Click(object sender, RoutedEventArgs e)
+        {
+            NavigationService.Navigate(new AutorisationPage());
         }
     }
 }

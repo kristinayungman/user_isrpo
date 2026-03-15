@@ -15,7 +15,8 @@
                 <TextBox Text="{Binding fio, StringFormat='Добро пожаловать {0}'}"></TextBox>
             </TextBlock>
             <Border Width="100" Height="70" CornerRadius="20" Background="red">
-                <Button Content="Выход" Background="Transparent" BorderBrush="Transparent" Foreground="White" FontSize="25" Click="Exit_Click"/>
+                <Button Content="Выход" Background="Transparent" BorderBrush="Transparent" Foreground="White" FontSize="25" Click="Button_Click" />
+                <!--Click="Exit_Click"-->
             </Border>
         </StackPanel>
     </Grid>

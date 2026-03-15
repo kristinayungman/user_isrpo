@@ -39,10 +39,10 @@
                 </StackPanel>
                 <StackPanel Grid.Row="3" HorizontalAlignment="Center" Orientation="Horizontal">
                     <Border Width="200" Height="50" CornerRadius="20" Background="green" Margin="0 0 10 0">
-                        <Button Content="Войти" Background="Transparent" BorderBrush="Transparent" Foreground="White" FontSize="25" Click="Register_Click"/>
+                        <Button Content="Войти" Background="Transparent" BorderBrush="Transparent" Foreground="White" FontSize="25"  Click="Auto_Click" />
                     </Border>
                     <Border Width="90" Height="50" CornerRadius="20" Background="green">
-                        <Button Content="Рег-ия" Background="Transparent" BorderBrush="Transparent" Foreground="White" FontSize="25" Click="Auto_Click"/>
+                        <Button Content="Рег-ия" Background="Transparent" BorderBrush="Transparent" Foreground="White" FontSize="25" Click="Register_Click"/>
                     </Border>
                 </StackPanel>
             </Grid>

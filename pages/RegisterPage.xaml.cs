@@ -29,6 +29,11 @@ namespace UserApp.pages
 
         private void Auto_Click(object sender, RoutedEventArgs e)
         {
+            NavigationService.Navigate(new AutorisationPage());
+        }
+
+        private void Register_Click(object sender, RoutedEventArgs e)
+        {
             StringBuilder errors = new StringBuilder();
 
             if (string.IsNullOrWhiteSpace(_currentUser.fio))
@@ -58,13 +63,8 @@ namespace UserApp.pages
             {
                 MessageBox.Show(ex.Message.ToString(), "Сообщение", MessageBoxButton.OK, MessageBoxImage.Information);
             }
-            _currentUser.admin = false; 
-            NavigationService.Navigate(new AutorisationPage());
-        }
-
-        private void Register_Click(object sender, RoutedEventArgs e)
-        {
-
+            _currentUser.admin = false;
+            NavigationService.Navigate(new LKPage(DataContext as User));
         }
     }
 }

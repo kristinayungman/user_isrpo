@@ -4,17 +4,17 @@
 winexe
 C#
 .cs
-C:\Users\mezin\Desktop\wpf_isrpo-main\obj\Debug\
+C:\Users\Ноутбук\Desktop\UserЮнгман\wpf_isrpo\obj\Debug\
 UserApp
 none
 false
 DEBUG;TRACE
-C:\Users\mezin\Desktop\wpf_isrpo-main\App.xaml
+C:\Users\Ноутбук\Desktop\UserЮнгман\wpf_isrpo\App.xaml
 5-1630145062
 21239207485
-15-1802568309
-18470218975
+15-463772778
+18-1674558537
 MainWindow.xaml;pages\AdminPage.xaml;pages\AutorisationPage.xaml;pages\LKPage.xaml;pages\RegisterPage.xaml;
 
-True
+False
 

@@ -8,6 +8,6 @@ namespace UserApp
 {
     public class DB
     {
-        public static UserBaseEntities Context = new UserBaseEntities();
+        public static UserBaseEntities1 Context = new UserBaseEntities1();
     }
 }
